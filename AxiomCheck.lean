@@ -1,0 +1,6 @@
+import DavenportCounterexample
+
+#print axioms davenport_counterexample
+#print axioms davenport_counterexample_fin15
+#print axioms davenport_six_fifteen_not_76
+#print axioms davenport_six_fifteen_not_76_fin15
